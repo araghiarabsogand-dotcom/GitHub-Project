@@ -1,3 +1,4 @@
 GitHub project
 this is my first git and github
-repository.
+repository
+this repository is connected to my local repository.
